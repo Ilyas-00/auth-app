@@ -1,0 +1,15 @@
+// auth-backend/src/main/java/com/authapp/auth_backend/controller/HelloController.java
+
+package com.authapp.auth_backend.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class HelloController {
+
+    @GetMapping("/hello")
+    public String hello() {
+        return "Hello depuis le backend sécurisé";
+    }
+}
