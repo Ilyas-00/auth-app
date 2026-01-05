@@ -1,0 +1,12 @@
+databaseChangeLog:
+- changeSet:
+    id: 1764670110110-1
+    author: loading (generated)
+    changes:
+    - addColumn:
+        columns:
+        - column:
+            name: description
+            type: varchar(500)
+        tableName: products
+
